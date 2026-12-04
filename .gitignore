@@ -1,0 +1,24 @@
+# secrets
+.env
+
+# data: raw scraped comments and downloaded datasets never go in git
+data/
+!data/README.md
+
+# trained weights are large; publish them to the Hugging Face Hub instead
+models/
+!models/README.md
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# outputs written by the Trainer
+runs/
+outputs/
+wandb/

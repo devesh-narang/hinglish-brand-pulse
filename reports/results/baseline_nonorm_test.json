@@ -1,0 +1,18 @@
+{
+  "macro_f1": 0.6833754711546103,
+  "accuracy": 0.6826666666666666,
+  "per_class_f1": {
+    "negative": 0.7284904688304997,
+    "neutral": 0.5741014278680453,
+    "positive": 0.747534516765286
+  },
+  "support": {
+    "negative": 900,
+    "neutral": 1100,
+    "positive": 1000
+  },
+  "model": "baseline_nonorm",
+  "C": 0.25,
+  "dev_macro_f1": 0.6179430307607147,
+  "cpu_ms_per_comment_batch": 0.5577061666663212
+}

@@ -1,0 +1,26 @@
+# Python 3.11. Pinned to the versions this project was built and tested with.
+# CPU-only PyTorch (smaller download):
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+transformers==5.26.0
+datasets==5.2.0
+accelerate==1.16.0
+huggingface-hub==2.5.0
+sentencepiece==0.2.3
+protobuf==7.36.2
+scikit-learn==1.9.1
+numpy==2.4.6
+pandas==3.1.2
+pyarrow==26.0.1
+emoji==2.16.0
+matplotlib==3.11.2
+plotly==7.2.0
+streamlit==1.68.0
+python-dotenv==1.2.4
+requests==2.34.2
+google-api-python-client==2.203.0
+onnx==1.23.2
+onnxruntime==1.32.0
+optimum==2.3.1
+tqdm==4.70.1
+pytest==9.2.0
