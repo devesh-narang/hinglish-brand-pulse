@@ -1,42 +1,46 @@
 #!/usr/bin/env bash
-# Full training run on a laptop CPU (no GPU). Used to produce the numbers in
-# the README. On Colab/Kaggle use notebooks/train_colab_kaggle.ipynb instead.
+# Full training run on a laptop CPU (no GPU), as used for the README numbers.
+# About 10 samples/s on an i7-13620H, so roughly 5-6 hours end to end.
+# On Colab/Kaggle use notebooks/train_colab_kaggle.ipynb instead.
 #
-# Expects raw model files in $RAW/<name>/ (downloaded with curl, see README)
-# and writes converted copies to $HFM/<name>/.
+# Expects converted encoders in $HFM/<name>/ (see scripts/fetch_models.py).
+# Run ONE copy at a time: on Windows, killing this shell does not kill the
+# python child it started; stop that process too.
 set -u
 cd "$(dirname "$0")/.."
-export HF_HOME="${HF_HOME:-D:/Dell/Dev/hf-cache}" PYTHONIOENCODING=utf-8 TOKENIZERS_PARALLELISM=false \
-       HF_HUB_DISABLE_SYMLINKS_WARNING=1 HF_HUB_DISABLE_XET=1
+export PYTHONIOENCODING=utf-8 TOKENIZERS_PARALLELISM=false HF_HUB_DISABLE_XET=1 HF_HUB_DISABLE_SYMLINKS_WARNING=1
 PY="${PY:-/d/Dell/Dev/venvs/brandpulse/Scripts/python.exe}"
-RAW="${RAW:-D:/Dell/Dev/hf-raw}"
 HFM="${HFM:-D:/Dell/Dev/hf-models}"
 mkdir -p logs
-
-remote_size() { curl -sIL "https://huggingface.co/$1/resolve/main/$2" | grep -i '^content-length' | tail -1 | tr -dc '0-9'; }
-wait_for() {  # wait until a local file has the same size as on the Hub
-  local want; want=$(remote_size "$1" "$2")
-  echo "waiting for $3 ($want bytes)"
-  until [ -f "$3" ] && [ "$(stat -c %s "$3")" = "$want" ]; do sleep 20; done
-}
 step() { echo "[$(date +%H:%M:%S)] $*"; }
+train() {  # tag model lr extra...
+  local tag=$1 model=$2 lr=$3; shift 3
+  if [ -f "reports/results/${tag}_test.json" ]; then step "skip $tag (done)"; return; fi
+  step "train $tag"
+  $PY -m brandpulse.train_transformer --model "$HFM/$model" --tag "$tag" --epochs 3 --lr "$lr" --save-model "$@" \
+      > "logs/$tag.log" 2>&1 || step "FAILED $tag"
+}
 
-wait_for l3cube-pune/hing-roberta pytorch_model.bin "$RAW/hing-roberta/pytorch_model.bin"
-step convert; $PY scripts/fetch_models.py "$RAW" "$HFM" > logs/convert.log 2>&1
-step "train hing-roberta"; $PY -m brandpulse.train_transformer --model "$HFM/hing-roberta" --tag hing-roberta \
-    --epochs 3 --save-model > logs/hing-roberta.log 2>&1
-step "domain stage 2"; $PY -m brandpulse.domain --transformer models/sentiment_hing-roberta > logs/domain_hing.log 2>&1
-step "aspects"; $PY -m brandpulse.aspects --base "$HFM/hing-roberta" --sentiment-base models/sentiment_hing-roberta \
-    --skip-zero-shot > logs/aspects.log 2>&1
-step "score demo"; $PY -m brandpulse.score > logs/score.log 2>&1
+train xlmr xlm-roberta-base 2e-5 --resume auto
+train hing-roberta hing-roberta 3e-5
+train muril muril-base-cased 4e-5
 
-wait_for google/muril-base-cased pytorch_model.bin "$RAW/muril-base-cased/pytorch_model.bin"
-wait_for FacebookAI/xlm-roberta-base model.safetensors "$RAW/xlm-roberta-base/model.safetensors"
-step convert; $PY scripts/fetch_models.py "$RAW" "$HFM" >> logs/convert.log 2>&1
-step "train muril"; $PY -m brandpulse.train_transformer --model "$HFM/muril-base-cased" --tag muril \
-    --epochs 3 --lr 4e-5 > logs/muril.log 2>&1
-step "train xlmr"; $PY -m brandpulse.train_transformer --model "$HFM/xlm-roberta-base" --tag xlmr \
-    --epochs 3 --lr 2e-5 > logs/xlmr.log 2>&1
-step "ablation: hing-roberta without normalization"; $PY -m brandpulse.train_transformer \
-    --model "$HFM/hing-roberta" --tag hing-roberta_nonorm --no-norm --epochs 3 > logs/hing-roberta_nonorm.log 2>&1
+BEST=$($PY - <<'EOF'
+import json, glob
+best = max((json.load(open(p)) for p in glob.glob("reports/results/*_test.json")
+            if "dev_macro_f1" in json.load(open(p)) and "nonorm" not in p and "baseline" not in p),
+           key=lambda r: r["dev_macro_f1"])
+print(best["model"])
+EOF
+)
+step "best on dev: $BEST"
+BEST_BASE=$( [ "$BEST" = muril ] && echo muril-base-cased || ([ "$BEST" = xlmr ] && echo xlm-roberta-base || echo hing-roberta) )
+
+step "domain stage 2"; $PY -m brandpulse.domain --transformer "models/sentiment_$BEST" > logs/domain_$BEST.log 2>&1 || step "FAILED domain"
+step "aspects"; $PY -m brandpulse.aspects --base "$HFM/$BEST_BASE" --sentiment-base "models/sentiment_$BEST" \
+    --zero-shot-model "$HFM/mdeberta-xnli" > logs/aspects.log 2>&1 || step "FAILED aspects"
+step "score demo"; $PY -m brandpulse.score > logs/score.log 2>&1 || step "FAILED score"
+step "speed"; $PY -m brandpulse.speed --model "models/sentiment_${BEST}_domain" > logs/speed.log 2>&1 || step "FAILED speed"
+step "errors"; $PY -m brandpulse.errors --tag "$BEST" > logs/errors.log 2>&1 || step "FAILED errors"
+step "ablation"; train "${BEST}_nonorm" "$BEST_BASE" "$( [ "$BEST" = muril ] && echo 4e-5 || ([ "$BEST" = xlmr ] && echo 2e-5 || echo 3e-5))" --no-norm
 step done

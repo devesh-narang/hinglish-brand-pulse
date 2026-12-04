@@ -76,6 +76,7 @@ def main(argv=None):
     ap.add_argument("--freeze-embeddings", action="store_true",
                     help="keep the word-embedding table fixed (much faster on CPU; see docs)")
     ap.add_argument("--skip-ood", action="store_true", help="skip the YouTube out-of-domain evaluation")
+    ap.add_argument("--resume", default=None, help="checkpoint folder to resume from, or 'auto' for the latest")
     args = ap.parse_args(argv)
 
     set_seed(args.seed)
@@ -142,7 +143,8 @@ def main(argv=None):
         callbacks=[EarlyStoppingCallback(early_stopping_patience=2)],
     )
     t0 = time.time()
-    trainer.train()
+    resume = True if args.resume == "auto" else args.resume
+    trainer.train(resume_from_checkpoint=resume)
     train_minutes = (time.time() - t0) / 60
 
     dev_f1 = trainer.evaluate(ds_dev)["eval_macro_f1"]
