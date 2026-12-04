@@ -1,0 +1,46 @@
+# SYNTHETIC batch 2 (Claude-written).
+0|d0|Instamart Noida sector 62 me hai?
+0|pr0|One Lite kitne ka hai?
+0|app0|Swiggy me UPI autopay kaise band kare?
+0||Aaj Swiggy pe kya trending hai?
+0|q0|Instamart pe organic vegetables milti hai?
+0|ad0|Ye ad me kaunsa comedian hai?
+0|cs0|Order cancel karne pe paisa wapas aata hai?
+0||Mere area me Swiggy abhi aaya hai
+0|d0|Kya Swiggy bus stand pe deliver karega?
+0|q0|Kaunsa restaurant healthy food deta hai?
+0|app0|Swiggy app ka dark mode hai?
+-|q+,d-|Khana accha tha bas rider ne 50 min lagaye
++|d+,q-|Delivery ultra fast par khana average
+-|pr-,d+|Fast toh hai par itni fees ke baad sasta nahi
++|cs+,pk-|Packet phata tha par support ne turant refund diya
+-|app-,pr+|Offers acche hai par app hang karta hai
+-|d-|10 minute delivery, Swiggy time zone me 10 minute = 1 ghanta 🙂
+-|cs-|Kya service hai, refund ka wait karte karte birthday aa gaya 🎂🙃
+-|q-|Fresh fruits mangaye, museum ke fossils aaye 😂
++|d+|Got my groceries in 9 minutes, impressive
+-|q-|Received rotten bananas, really disappointing
++|app+|The new app design is clean and fast
+-|pr-|Small cart fee is a ripoff
++|ad+|Brilliant ad, the timing is perfect
+-|cs-|Chat support kept repeating the same script
++|d+|सामान 10 मिनट में आ गया
+-|q-|सब्ज़ियाँ सड़ी हुई थीं
+-|cs-|रिफंड अभी तक नहीं आया
++|d+|bhai 8 min me aa gya order 😮
+-|app-|app bar bar crash ho rha h
++|pr+|offer me sb sasta mila 👍
++|o+|Swiggy riders ki mehnat ko salaam 🙏
+-|o-|Swiggy dark stores se chhote dukandaar khatam ho rahe hai
+0|o0|Swiggy profit me kab aayega?
++|q+,pk+|Sab fresh aur neatly packed
+-|q-,d-|Doodh phata hua aur 40 min late
++|cs+|Missing item ka refund bina sawal ke
+-|pr-|Instamart pe har cheez ka price MRP se upar, check karo
++|app+|Swiggy ki tracking map pe ekdam sahi dikhti hai
+-|d-|Rider order lekar gayab, call bhi nahi uthata
++|d+,q+|Garam biryani 25 min me, kya baat hai
+0||Ad ke baad video shuru 😂
+-|ad-|Ye ad 5 baar dekh liya aaj, bas karo
++|ad+|Swiggy ka ad cricket match me sabse accha tha
+-|pk-|Ice cream ka box geela aur pighla hua

@@ -1,0 +1,179 @@
+# SYNTHETIC comments written by Claude to stand in for YouTube comments until a
+# YouTube API key is added. Not real users. Format: overall|aspects|text
+# overall/aspect sentiment: + positive, 0 neutral, - negative
+# aspect codes: pr price, q product_quality, d delivery, cs customer_service,
+#               ad ads_campaign, pk packaging, app app_website, o other
++|q+|Airdopes 141 ka bass ekdum zabardast hai bhai 🔥
+-|q-|2 mahine me hi left earbud ne kaam karna band kar diya 😡
++|pr+,q+|1299 me itna accha sound, paisa vasool
+-|cs-|Warranty claim kiya 20 din ho gaye koi reply nahi
+0|q0|Kya ye earbuds iPhone ke saath connect honge?
++|ad+|Ye ad ka music kisne banaya, full repeat pe hai
+-|q-|Battery backup jitna bola tha uska aadha bhi nahi deta
+-|d-|Flipkart se order kiya 7 din ho gaye abhi tak nahi aaya
++|q+|Rockerz 450 use kar raha hu 2 saal se, still going strong
+-|q-,cs-|Mic ki quality bakwas hai, calls pe koi sunta hi nahi. Service center wale bolte hai normal hai
+0||First comment 😎
++|o+|Proud of an Indian brand doing this well 🇮🇳
+-|pk-|Box khula hua aaya aur earbuds ke tips missing the
+-|q-|Watch ka strap ek hafte me toot gaya, cheap plastic
++|q+|Bhai calling quality really surprised me, ENC actually works
+-|pr-|Price badha diya aur features wahi purane, not fair
+0|ad0|Ad me kaun sa gaana hai?
+-|q-|Bluetooth baar baar disconnect hota hai laptop se
++|pk+|Packaging premium lagi, gift karne layak
+-|cs-|Customer care number pe koi call uthata hi nahi 😤
++|q+,pr+|Under 2k best smartwatch, display bright hai
+-|q-|Smartwatch ka step count galat dikhata hai, 100 kadam chalo 300 batata hai
+-|q-|bahuttt bekar sound hai bhai, treble phat jata hai
++|ad+|Kartik Aaryan wala ad mast hai 😂
+-|ad-|Har video me same celebrity, bore ho gaye
+-|app-|boAt Crest app me watch pair hi nahi hoti
++|cs+|Replacement 5 din me mil gaya, service acchi thi
+-|q-|Charging case ka lid loose hai, ek mahine me hi
+0|q0|Gaming mode me latency kitni hai?
++|q+|gym me use karta hu, sweat proof hai sach me 💪
+-|q-|Fake product mila, sound bilkul different hai original se
+-|d-,pk-|Late bhi aaya aur box pichka hua tha
++||Love it 😍😍
+-|q-|Ek earbud me awaz kam aati hai dusre se
+-|cs-|Replacement ke liye 3 baar courier bhejna pada, thak gaya
++|q+|Speaker Stone 1200 ka bass room hila deta hai
+0|pr0|Next sale kab hai? Price drop hoga kya
+-|pr-|Itna mehenga hai ab boAt, pehle budget brand tha
++|pr+|Sale me 899 me liya, worth it
+-|q-|Volume full karne pe bhi awaz kam hai
+-|o-|Sab Chinese product pe logo laga ke bechte ho, Indian brand bolke
++|q+|Noise cancellation is decent for the price
+0|q0|Kya isme wireless charging hai?
+-|q-|Watch ki battery 2 din bhi nahi chalti, claim 7 din ka
++|ad+|Ad dekh ke hi le liya lol, aur product bhi accha nikla
+-|app-|App update ke baad notifications aani band ho gayi
++|q+|Touch controls bahut smooth hai
+-|cs-|Support chat pe sirf bot hai, insaan se baat hi nahi hoti
+-|q-|Neckband ka wire 4 mahine me toot gaya
++|q+|Nirvana series ka sound balanced hai, no complaints
+0||Kaun kaun 2026 me dekh raha hai
+-|q-,cs-|Defective piece aaya aur service center ne bola physical damage hai, jhooth
++|o+|Aman Gupta ki story inspiring hai
+-|d-|Order cancel kar diya bina bataye
++|q+|Battery seriously 40 hours chal rahi hai
+-|q-|Earbuds kaan se gir jaate hai baar baar
+-|pr-|Same product Amazon pe 300 rupay sasta hai, official site pe kyun mehenga
++|q+|Mic quality for online classes is good
+-|q-|bhai sound me jaan hi nahi hai, bass naam ka
+0|ad0|Ye ad TV pe bhi aata hai kya
+-|q-|Watch screen pe scratch jaldi aa jate hai
++|cs+|Customer support ne jaldi solve kiya issue, thanks boAt
+-|cs-|Warranty card bhi nahi diya aur ab claim reject 😡
++|q+|Waterproof hai, barish me bhi chal gaya
+-|q-|Ek hafte me charging port loose ho gaya
++|pr+,q+|Value for money product hai honestly
+-|pk-|Seal tuta hua tha, used product bheja kya?
+0|q0|Android 15 pe support karega?
+-|q-|Lag hota hai video dekhte waqt, sound late aata hai
++||boAt hamesha best ❤️
+-|ad-|Ad me jo dikhaya woh product me hai hi nahi
+-|q-|Speaker ki battery ab 1 ghanta bhi nahi chalti
++|q+|Smartwatch ka design premium lagta hai
+-|app-|App bar bar login maangta hai, irritating
+-|cs-|Email kiya 4 baar, automated reply aata hai bas
++|d+|Next day delivery mil gayi, fast
+-|q-|nhi lena bhai, quality ab pehle jaisi nahi rahi
++|q+|Pehle wala Airdopes bhi accha tha ye aur bhi better
+0|pr0|EMI pe milega kya?
+-|q-|Bluetooth range 2 meter bhi nahi
++|ad+|Background music ka naam batao please 🎵
+-|q-|Earbuds garam ho jate hai charging pe, darr lagta hai
++|q+|Clear calling even in traffic, impressed
+-|q-,pr-|Paise barbaad, bekar product
+0||Kisi ne Airdopes 311 try kiya?
+-|d-|Courier wale ne bola delivered par mila hi nahi
++|o+|Indian startups ko support karo 🙌
+-|q-|Watch ka heart rate sensor fake lagta hai
++|q+|Bass lovers ke liye best
+-|cs-|Service center city me hai hi nahi, courier karo aur 1 mahina wait
++|pk+|Unboxing experience was really nice
+-|q-|Left right sync nahi hota
+0|q0|Is the warranty 1 year or 6 months?
++|pr+|Itne kam price me itna kuch, mast
+-|q-|Charging cable 2 hafte me kharab
+-|app-,q-|Watch app se sync nahi hoti aur steps bhi galat
++|ad+|Ye campaign kaafi creative tha
+-|ad-|Fake reviews wala ad, sab paid influencer
++|q+|Sound stage is wide for the price, surprised
+-|q-|Buttons hard hai, dabane me kaan dard karta hai
++|cs+|Replacement bina sawal ke mil gaya 👍
+0|ad0|Ye video kab shoot hua?
+-|q-|Watch 3 mahine me dead ho gayi
++|q+|Low latency mode actually helps in BGMI
+-|q-|Speaker se crackling sound aati hai high volume pe
+-|cs-|Refund ki jagah coupon de diya, chahiye tha paisa
++|q+,d+|Product accha hai aur delivery bhi time pe
+-|q-,d+|Delivery toh jaldi ho gayi par product defective nikla
++|q+,cs-|Product mast hai par customer care wale useless hai
+-|pr-,q+|Sound accha hai par 2999 zyada hai iske liye
+0||Nice video
+-|q-|Airdopes ka case scratch magnet hai
++|q+|Zabardast bass, kaafi loud bhi
+-|q-|wahh kya quality hai, ek din me hi kharab 🙂
+-|cs-|wah boAt support, 30 din me ek reply, kamaal 👏
+-|d-|wow super fast delivery, sirf 12 din lage 🙃
++|q+|Mere bhai ko gift kiya, usko bahut pasand aaya
+-|q-|Volume buttons kaam nahi karte
+0|o0|boAt ka IPO kab aa raha hai?
+-|pk-|Plastic packaging bahut zyada, eco friendly karo
++|q+|ANC is not perfect but good enough for metro
+-|q-|Bass zyada hai vocals dab jate hai
++|ad+|Jingle catchy hai yaar 😂
+-|o-|Ab boAt bhi sirf marketing pe chal raha hai
++|q+|Watch ka AMOLED display mast hai
+-|app-|Website pe payment fail hua aur paise kat gaye
+-|cs-,app-|Website pe order fail, paise kat gaye, support bolta hai 7 din wait karo
++|d+|Delivery 2 din me, packaging bhi badhiya
+0|q0|Kya isme multipoint connection hai?
+-|q-|Ek earbud charge hi nahi hota
++|q+|Sound clarity bahut acchi hai
+-|q-|bhut ghatiya quality, dobara kabhi nahi
++|pr+|Offer me 2 liye, dono mast chal rahe
+-|ad-|Itna loud ad, bas karo yaar
+0||Mujhe bhi chahiye 😁
+-|q-|Watch ki notifications late aati hai
++|cs+|boAt care team was polite and helpful
+-|q-|Ear tips kaan me fit nahi hote, dard hota hai
++|q+|Battery life is crazy good
+-|q-|Stone speaker paani me kharab ho gaya, IPX7 bola tha
+0|d0|Kya pin code 841301 pe delivery hoti hai?
+-|pr-|Discount ke naam pe MRP badha ke dikhate ho
++|o+|Indian brand ko itna bada dekh ke accha lagta hai
+-|q-|Sound distort hota hai bass heavy songs me
++|q+|Comfortable for long use, kaan dard nahi hota
+-|cs-|IVR me ghoomte raho, koi agent nahi milta
++|ad+|This ad made my day 😄
+-|q-,cs-|Dono earbud kharab, aur claim karo toh bolte bill dikhao jo box me tha hi nahi
++|q+|Mic ki awaaz clear jaati hai
+-|q-|Watch ka GPS kaam hi nahi karta
+0|ad0|Ye ad me jo ladki hai woh kaun hai?
+-|q-|Charging me 3 ghante lagte hai
++|q+|Accha product hai bhai le lo
+-|d-|Out for delivery 3 din se dikha raha hai
++|pk+|Box chhota aur compact, accha laga
+-|q-|Bluetooth version purana hai, lag karta hai
++|q+|Sound bohot accha hai bhai 👌
+-|o-|Brand ambassador badal do pls 😅
+0||Notification gang 🔔
++|q+,pr+|Price ke hisaab se best earbuds
+-|q-|Ek mahine me hi mic kharab
+-|app-|App me firmware update fail ho jata hai
++|cs+|Doorstep pickup tha replacement ke liye, nice
+-|q-|Itna noise hota hai background me calls pe
++|q+|Watch ki battery 10 din chali
+-|q-|plastic body sasti lagti hai haath me
+0|q0|Which is better Airdopes 141 or 161?
+-|cs-|Bill nahi mila order ke saath, warranty kaise loon
++|d+|Delivery partner bahut polite tha
+-|pr-|Bina sale ke kabhi mat lena, overpriced
++|ad+|Ad ki cinematography acchi hai
+-|q-|Earbuds ki awaz kam ho gayi time ke saath
+-|q-|ghatiya sound, return kar diya
++|q+|Using for 1 year, no issues at all

@@ -1,12 +1,16 @@
 # secrets
 .env
 
-# data: raw scraped comments and downloaded datasets never go in git
-data/
+# data: raw scraped comments and downloaded datasets never go in git.
+# Exception: the synthetic, Claude-written labelled comments (no real users).
+data/*
 !data/README.md
+!data/labeled/
+data/labeled/*
+!data/labeled/synthetic/
 
 # trained weights are large; publish them to the Hugging Face Hub instead
-models/
+/models/
 !models/README.md
 
 # python
@@ -22,3 +26,4 @@ venv/
 runs/
 outputs/
 wandb/
+/logs/

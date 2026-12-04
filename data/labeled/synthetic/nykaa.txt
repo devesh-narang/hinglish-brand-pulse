@@ -1,0 +1,140 @@
+# SYNTHETIC comments written by Claude (see boat.txt for format). Not real users.
++|q+|Nykaa matte lipstick ka shade bahut pyara hai 💄
+-|q-|Lipstick 1 ghante me utar gayi, long lasting kahan se
++|pr+|Pink Friday sale me 50% off, maza aa gaya
+-|pr-|Sale me bhi koi discount nahi, MRP pe hi
+-|d-|Order 12 din se pending, tracking update nahi
++|d+|3 din me delivery, sab sahi condition me
+-|pk-|Foundation ki bottle toot ke aayi 😭
++|pk+|Bubble wrap me acche se pack tha, kuch nahi toota
+0|q0|Kya ye shade dusky skin pe suit karega?
+-|q-|Fake product mila, original jaisa bilkul nahi
+-|q-,cs-|Fake product mila aur Nykaa bolta hai hum authentic hi bechte hai
++|o+|Nykaa pe original products milte hai, trust hai
+-|o-|Nykaa pe bhi ab duplicate aane lage
++|ad+|Ye ad bahut stylish hai ✨
+-|ad-|Ad me sirf filters, real me koi aisa nahi dikhta
+-|cs-|Return pickup 3 baar cancel kiya bina bataye
++|cs+|Return easily ho gaya, refund bhi jaldi
+-|app-|App me size filter kaam nahi karta
++|app+|App ka virtual try on mast hai
+-|app-|Virtual try on me shade bilkul alag dikhta hai
+0|pr0|Next sale kab hai?
++|q+|Kajal ekdum smudge proof hai
+-|q-|Kajal se aankh me jalan
+-|d-|Delivery partner ne bina call kiye return kar diya
++|q+|Sunscreen bahut light hai, no white cast
+-|q-|Moisturizer se breakout ho gaya
++|pr+|Free gift wala offer accha tha 🎁
+-|pr-|Free gift ke liye 1999 ka order karo, scam hai
+-|pk-|Seal open tha, kisi ne use kiya hua bheja
+-|pk-,cs-|Used product aaya seal toot ke, aur return accept nahi kiya
++|ad+|Katrina ka ad 😍
+-|ad-|Influencer marketing over ho gayi hai
++|q+|Nykaa Fashion ka kurta bahut comfortable
+-|q-|Kurta ka colour pehli dhulai me utar gaya
+0||Kaun kaun Nykaa addict hai? 🙋‍♀️
++|o+|Falguni Nayar inspiration hai ❤️
+-|o-|Nykaa ke shares girte ja rahe hai
+-|app-|Checkout pe app hang ho jata hai
+-|app-|Payment fail aur paise kat gaye
++|app+|App ka UI bahut clean hai
+-|d-|Express delivery ka charge liya aur 6 din lage
+-|d-,pr-|Express delivery ka paisa liya aur 6 din me aaya, paise wapas do
++|d+|Next day delivery mumbai me, love it
+0|d0|Kya Nykaa international ship karta hai?
+-|q-|Perfume ki smell 30 min me gayab
++|q+|Perfume long lasting hai, compliments mile
+-|cs-|Customer care number hi nahi mila website pe
++|cs+|Chat support ne exchange jaldi kar diya
+-|q-|Shade card se bilkul alag colour
++|q+|Highlighter ka glow next level ✨
+0|ad0|Ad me kaunsi lipstick hai?
+-|pr-|Har cheez dusri site pe sasti milti hai
++|pr+|Nykaa Prive points se discount mila
+-|pk-|Box itna bada aur product itna chhota, plastic waste
++|pk+|Pink box bahut cute hai, gift ke liye best
+-|q-|Hair serum chipchipa hai
++|q+|Mascara volume deta hai bina clump
+-|q-|Mascara sukh gaya tha, purana stock
+-|q-,cs-|Purana stock bheja, expiry 1 mahina baaki, support ne bola chalta hai
++|cs+|Beauty advisor ne accha suggest kiya
+0||Ye video kitne log Nykaa ke liye dekh rahe hai
+-|ad-|Same ad har video se pehle, skip bhi nahi hota
++|ad+|Nykaa ka festive campaign bahut pyara tha
+-|d-|Courier wale ne bola address nahi mila, jabki sahi tha
++|d+|Delivery time se pehle aa gayi 😄
+-|app-|Wishlist se items gayab ho jate hai
++|app+|Notifications se sale miss nahi hoti
+-|app-|Har ghante notification, uninstall kar diya
++|q+|Nykaa ka nail paint 1 hafte chalta hai bina chip
+-|q-|Nail paint 2 din me chip ho gaya
+0|pr0|Coupon code kya hai abhi?
+-|pr-|Coupon kaam hi nahi karta
+-|pr-,app-|Coupon code invalid dikhata hai app pe
++|pr+,q+|Achha product aur price bhi theek
+-|o-|Nykaa ab sirf apne brands promote karta hai
++|o+|Sab brands ek jagah, convenient hai
+-|cs-|Refund 15 din se nahi aaya
++|cs+|Refund 2 din me account me aa gaya
+-|pk-|Compact powder toot ke chura ho gaya
++|q+|Primer se makeup pura din tikta hai
+-|q-|Primer se pores aur dikhne lage
+0|q0|Kya ye vegan hai?
++|ad+|Ye wala ad dekh ke order kiya 😂
+-|ad-|Ad me jo shade dikhaya woh bheja hi nahi
+-|d-|Order lost, courier bolta hai Nykaa se baat karo
+-|d-,cs-|Order lost aur Nykaa bolta hai courier se baat karo, ping pong
++|pk+,d+|Packaging aur delivery dono fast and safe
++|q+|Skin bahut soft feel karti hai
+-|q-|Allergy ho gayi face cream se
+-|q-|nahi lena bhai, quality gir gayi hai
++|o+|Nykaa ka loyalty program accha hai
+0||Pehla comment 🎉
+-|app-|Website pe login nahi ho raha
++|app+|Website fast load hoti hai
+-|cs-|Bot se baat karke thak gaye
++|pr+|Combo offer me 3 lipstick 999 me
+-|pr-|Mehenga hai baaki apps se
++|q+|Concealer coverage bahut accha
+-|q-|Concealer cakey lagta hai
+-|pk-|Lipstick ka cap toota hua
++|pk+|Tamper proof seal tha, safe laga
+0|ad0|Ad ka music bata do
++|ad+|Ad ki model bahut sundar hai
+-|ad-|Ad over glamorous hai, relatable nahi
+-|d-|Out for delivery 4 din se
++|d+|Delivery wale bhaiya bahut polite
++|cs+|Wrong item aaya, turant replace kiya, good job
+-|cs-|Wrong item aaya aur return window band bol diya
+-|q-|Foundation se face grey dikhta hai
++|q+|Foundation ekdum skin jaisa blend hota hai
+0|q0|Kya ye dry skin pe kaam karega?
+-|o-|Nykaa wale fake reviews delete nahi karte
++|o+|Reviews honest lagte hai Nykaa pe
+-|app-|App me filter lagao toh result zero
++|q+|Sheet mask se instant glow
+-|q-|Sheet mask sukha hua tha
+-|pr-|Shipping charge 99 bhi lagate ho
++|pr+|Free shipping above 499, theek hai
+-|d-|wah Nykaa, 2 din bola 2 hafte me aaya 🙂
+-|q-|kya baat hai, lipstick lagate hi toot gayi 👏
++|q+|Lip balm se lips bahut soft
+-|cs-|Agent ne call pe rude baat ki
++|ad+|Nykaa ka 'beauty for all' campaign 👏
+0||Kya baat hai 😍
+-|pk-|Parcel geela aaya, andar sab kharab
++|q+,pr+|Value for money makeup kit
+-|q-,pr-|Mehenga aur quality bhi average
++|d+|Same day delivery Delhi me 😍
+-|app-|App me order history hi nahi dikhti
++|cs+|Support ne patiently samjhaya
+-|q-|Eyeshadow pigmented hi nahi hai
++|q+|Eyeshadow palette ke colours bahut rich hai
+-|o-|Nykaa ka IPO paisa doob gaya
++|o+|Women led company, proud ❤️
+-|d-|Rider ne doosre ko de diya parcel
+0|cs0|Return policy kya hai?
+-|pk-|Plastic zyada, sustainable banao
++|ad+|Ad me body positivity dikhayi, accha laga
+-|q-|Bhai sab shade orange hai, Indian skin ke liye nahi

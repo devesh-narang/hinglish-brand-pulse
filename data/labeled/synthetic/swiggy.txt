@@ -1,0 +1,137 @@
+# SYNTHETIC comments written by Claude (see boat.txt for format). Not real users.
++|d+|Instamart 10 min me aa gaya, unbelievable ⚡
+-|d-|Instamart 10 min bola, 45 min lag gaye
+-|q-|Instamart se sade hue tamatar aaye 🤢
++|ad+|Swiggy ke ads me hamesha mazza aata hai 😂
+-|pr-|Handling fee, platform fee, rain fee... aur kya fee lagaoge
++|pr+|One membership se har order pe free delivery 👌
+-|app-|App me item add karo toh cart khali ho jata hai
+-|cs-|Missing item report kiya, refund reject kar diya
++|cs+|Support ne 1 min me refund kar diya, amazing
+0|d0|Instamart night me open hota hai?
+-|q-|Doodh ka packet expired tha
+-|q-,cs-|Expired doodh diya aur support bolta hai photo bhejo, bheji toh bhi reject
++|q+|Fruits fresh the is baar
+-|pk-|Eggs toote hue aaye, packing bekar
++|pk+|Eggs bhi safe aaye, packing achhi thi
+-|d-|Rider ne order kisi aur ko de diya
++|d+|Delivery partner ne barish me bhi safe pahunchaya 🙏
+0||Swiggy ya Zomato? 🤔
+-|o-|Zomato better hai Swiggy se ab
++|o+|Swiggy hamesha Zomato se better tha aur rahega
+-|app-|Swiggy app bahut slow ho gaya hai
++|app+|App ka search bahut fast hai
+-|pr-|Instamart pe MRP se zyada price, kaise?
+-|pr-|Bahar 40 ka, Instamart pe 55 ka, kya bakwas hai
++|pr+|Instamart pe offers acche milte hai
+-|d-|Order 1 ghanta late aur koi update nahi
+-|d-,cs-|1 ghanta late, support bolta hai thoda wait karein, kitna?
++|ad+|Voice of hunger wala ad 🔥
+-|ad-|Ye ad cringe hai yaar
+0|ad0|Ad me actor kaun hai?
++|q+|Biryani hamesha ki tarah lajawab
+-|q-|Burger me patty adhi kacchi
+-|q-|Wrong order mila, chicken ki jagah paneer
++|cs+|Agent ne bina argue kiye refund de diya
+-|cs-|Agent bolta hai policy hai, kuch nahi kar sakte
+-|app-|Payment UPI se fail aur paise kat gaye
++|app+|Swiggy Money se payment smooth hai
+-|pk-|Gravy leak, bag ganda
++|d+,q+|Garam garam khana time pe, wah
+-|d-|Rider ne bola delivered aur gayab
+0|pr0|One membership kitne ki hai?
+-|pr-|One lene ka koi fayda nahi, fee fir bhi lagti hai
++|o+|Swiggy ke riders ko insurance milta hai, accha step
+-|o-|Riders ko itna kam paisa dete ho, sharam karo
++|q+|Restaurant ka packaging aur taste dono badhiya
+-|q-|Instamart ka atta khula hua aur keede
+-|q-,pk-|Atta ka packet khula aur keede, packing bhi phati hui
++|d+|7 minute me delivery, record 😂
+-|d-|Instamart ka 10 minute ab 30 minute ho gaya
+0|app0|Swiggy Dineout kaise use kare?
++|app+|Dineout se table booking aasan
+-|app-|Dineout booking ke baad restaurant bola koi booking nahi
+-|cs-|Chat support me bas copy paste replies
++|ad+|IPL ad bahut creative tha 🏏
+-|ad-|Ad me jo discount dikhaya woh app me nahi mila
+-|ad-,pr-|Ad me 60% off bola, app pe sirf 10%
++|pr+|Swiggy ka flat 100 off coupon kaam kar gaya
+0||Raat ko 2 baje Swiggy hi sahara 😅
++|o+|Swiggy ne raat ki bhookh bachayi ❤️
+-|q-|Momos ki chutney nahi bheji
+-|q-|Itna kam quantity, bhook mit hi nahi
++|q+|Bahut tasty tha, dobara mangaunga
+-|d-|Delivery boy ne rude baat ki
+-|d-|Rider location share nahi kar raha tha
++|cs+|Late delivery pe coupon mila, accha gesture
+-|app-|Live tracking 10 min se same jagah atka hai
+-|pk-|Cold drink garam aur bottle leak
++|pk+|Sealed packaging, hygienic laga
+0|q0|Kya Instamart pe fresh fish milti hai?
+-|pr-|Small cart fee kya cheez hai bhai 😡
++|pr+|Free delivery above 199, accha hai
+-|d-|wow 10 min delivery, bas 1 ghanta 🙂
+-|cs-|wah Swiggy support, problem solve karne me expert 👏 kuch nahi kiya
++|q+|Instamart ke vegetables mandi se fresh
+-|q-|Bread me fungus tha
+-|q-,cs-|Bread me fungus, refund sirf aadha diya
++|d+|Rider bahut helpful, change bhi lekar aaya
+0||Kaun Swiggy pe kaam karta hai?
+-|app-|App bar bar logout ho jata hai
++|app+|Naya update smooth hai
+-|d-|Instamart ne half order hi deliver kiya
++|ad+|Ad ka jingle dimag me baith gaya 🎶
+-|ad-|Itne pop up ads app me, ganda experience
+-|app-|Notifications spam bahut zyada
++|cs+|Customer care ne turant call back kiya
+-|cs-|Callback ka bola, kabhi aaya hi nahi
+0|d0|Kya Swiggy village me deliver karta hai?
+-|d-|Pin code serviceable nahi bolta, kal tak tha
++|q+|Paneer butter masala ekdum restaurant jaisa
+-|q-|Paneer rubber jaisa tha
++|pr+,d+|Free delivery aur fast bhi
+-|pr-|Price restaurant se 30% zyada
+-|pk-|Container toota hua aaya
++|o+|Swiggy ka genie service useful hai
+-|o-|Genie band kar diya, kyun?
+0|ad0|Ye ad kahan dikha?
++|d+|Bahut jaldi aa gaya, impressed
+-|q-|Chai thandi aur pheeki
++|q+|Instamart ka ice cream jamaa hua aaya, perfect
+-|q-|Ice cream pighli hui
+-|d-,q-|Late aaya aur ice cream pighal gayi
++|cs+|Refund without proof bhi de diya, trust kiya
+-|app-|Coupon section me sab expired coupons
++|app+|Reorder feature time bachata hai
+-|d-|Rider ne bola khud neeche aao
+-|cs-|Complaint ka ticket hi close kar diya
+0||Swiggy IPO ke baad kya hua? 📉
+-|o-|Swiggy shares ne paisa doob diya 😭
++|ad+|Swiggy ka social media team mast hai
+-|pr-|Rain fee bhi lagate ho aur late bhi aate ho
++|q+|Is restaurant ka dosa best hai
+-|q-|Dosa soggy ho gaya
++|pk+|Dosa alag box me chutney alag, smart packing
+-|pk-|Sambar leak ho gaya
+0|pr0|Instamart pe minimum order kitna hai?
+-|d-|bahut late delivery, roz ka drama
++|d+|Order se pehle hi rider aa gaya 😂
+-|app-|Address galat pick karta hai GPS
+-|cs-|Refund 5-7 din bolte hai, 15 din ho gaye
++|cs+|Refund same day aaya
++|o+|Swiggy has the best UX in India
+-|app-|Swiggy Instamart app me cart sync nahi hota
+-|q-|Chicken me smell aa rahi thi
++|q+|Fresh aur garam, aur kya chahiye
+-|q-|Quantity kam, price zyada
+-|pr-,q-|Quantity kam, price zyada, ab nahi mangwaunga
++|ad+|Ad pe hans hans ke pet dard ho gaya 😂😂
+0||Notification squad 🔔
+-|d-|Rider ne cancel kar diya last moment pe
++|d+|Delivery boy ne mask aur gloves pehne the, safe laga
+-|pk-|Bag khula hua tha, kisi ne khol ke dekha?
++|q+|Instamart ke flowers bahut fresh
+-|q-|Phool murjhaye hue aaye
+-|app-|Payment page pe app crash
++|pr+|Swiggy One se saal me 3000 bache
+-|o-|Swiggy riders ki halat dekho, kuch karo

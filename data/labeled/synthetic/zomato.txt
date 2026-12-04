@@ -1,0 +1,141 @@
+# SYNTHETIC comments written by Claude (see boat.txt for format). Not real users.
+-|d-|Order 1 ghante se out for delivery dikha raha hai 😡
++|d+|20 min me khana aa gaya, garam bhi tha 🔥
+-|q-|Biryani thandi aur bilkul bekar thi
++|ad+|Zomato ke ads hamesha funny hote hai 😂
+-|cs-|Refund ke liye chat kiya, bot bas sorry bolta rehta hai
+-|pr-|Platform fee aur delivery fee mila ke khane se zyada charges
+0|app0|Zomato Gold ab bhi hai kya?
+-|d-|Delivery partner ne khana gira diya aur bola aisa hi aaya
++|pr+|Gold membership se kaafi paisa bacha
+-|app-|App baar baar hang ho jata hai payment pe
+-|pk-|Dal leak ho gayi pure bag me
++|cs+|Missing item ka refund turant mil gaya 👍
+-|q-|Pizza me cheese naam ka bhi nahi tha
++|ad+|Ye wala ad bahut emotional tha 🥺
+-|d-|Order deliver dikha diya par mila hi nahi
+0|d0|Kya 2 baje raat ko bhi delivery hoti hai?
+-|pr-|Restaurant me 200 ka, Zomato pe 350 ka, kya scam hai
++|d+|Barish me bhi delivery boy time pe aaya, salute 🙏
+-|cs-|Customer care wale ne call kaat diya
+-|app-|Coupon apply nahi ho raha, error aata hai
++|q+|Restaurant ka khana bilkul fresh tha
+-|d-,q-|Late bhi aaya aur khana thanda bhi
++|o+|Zomato ka twitter handle bahut funny hai
+-|o-|Ye log restaurants se bhi zyada commission lete hai
+0|ad0|Ad me gaana kaunsa hai?
+-|d-|wah 45 min bola tha, 2 ghante me aaya, kamaal hai 🙂
++|app+|App ka naya UI clean hai
+-|pk-|Packaging itni weak ki sab mix ho gaya
++|d+,q+|Fast delivery aur khana mast
+-|q-|Galat order aaya, veg ki jagah non veg 😡
+-|cs-,q-|Galat order aaya veg ki jagah non veg aur support ne sirf 50 ka coupon diya
++|pr+|50% off wala offer mast tha
+-|pr-|Offers ab pehle jaise nahi rahe
+0||Kaun kaun aaj Zomato se order kar raha hai
+-|app-|Live tracking galat location dikhata hai
++|cs+|Support ne 2 minute me issue solve kar diya
+-|d-|Delivery boy ne extra paise maange cash me
+-|ad-|Ye ad samajh hi nahi aaya, kya bechna chahte ho
++|ad+|Creative team ko raise do 😂
+-|q-|Khane me baal nikla 🤮
+-|q-,cs-|Khane me baal nikla, complaint ki toh bole restaurant se baat karo
++|d+|Hyperpure ke saath restaurant ka khana bhi fast
+0|pr0|Platform fee kitni hai ab?
+-|pr-|Har order pe platform fee badha dete ho
++|o+|Feeding India initiative accha hai ❤️
+-|app-|Payment kat gaya par order place nahi hua
+-|app-,cs-|Payment kat gaya order nahi hua aur 7 din se refund pending
++|d+|Delivery partner ne call karke address confirm kiya, nice
+-|d-|Rider location se 2 km door ghoom raha tha 40 min
++|q+|Momos itne acche the ki dobara order kiya
+-|pk-|Container ka dhakkan khula hua tha
++|pk+|Tamper proof sticker laga tha, safe laga
+0|app0|Zomato pe cash on delivery band ho gaya kya?
+-|q-|Portion size bahut chhota tha price ke hisab se
+-|pr-,q-|Itna chhota portion aur 400 rupaye
++|ad+|Deepinder ka ad me aana unexpected tha 😂
+-|o-|Zomato ne 10 min delivery ka promise karke riders pe pressure dala
++|q+|Paneer tikka was amazing
+-|d-|Order cancel kar diya rider ne aur paise bhi gaye
++|cs+|Customer support bahut polite thi
+-|cs-|Bot ke alawa koi option hi nahi
+0||Bhai bhook lagi hai video dekh ke 😋
+-|app-|Notification spam band karo yaar, din me 10 baar
++|app+|Reorder button bahut useful hai
+-|d-|Delivery time 30 min dikhata hai, aata 1 ghante me
++|pr+|Zomato Gold se free delivery, paisa vasool
+-|q-|Stale khana bheja, smell aa rahi thi
++|ad+|IPL wala campaign mast tha 🏏
+-|ad-|Ad me jo khana dikhate ho woh kabhi nahi aata
++|d+,cs+|Delivery late thi par support ne compensation diya, accha laga
+-|pk-|Cold drink ki bottle khuli hui thi
+0|d0|Gurgaon me delivery kitne time me hoti hai?
+-|q-|Restaurant rating 4.5 par khana 2 star layak
++|q+|Desserts kabhi disappoint nahi karte
+-|cs-|Complaint close kar di bina solve kiye
++|o+|Zomato ki marketing team best hai India me
+-|app-|App me address save hi nahi hota
+-|d-|Rider ne bola gate pe aao, 4th floor se neeche jao
++|d+|Delivery boy bahut friendly tha, 5 star diya
+-|pr-|Surge pricing barish me bhi, insaaf karo
++|pr+|Weekend offer me 2 meals ek ke daam me
+0|ad0|Ye ad kab release hua?
+-|q-|Fries soggy aur thande
++|q+|Biryani as always perfect
+-|d-,cs-|2 ghante late, phir support ne bola rider ki galti hai hum kya kare
++|pk+|Packaging mast thi, kuch nahi gira
+-|o-|Restaurants ko itna commission, isliye menu price zyada
++|app+|Group order feature bahut accha hai
+-|app-|Login OTP aata hi nahi
+-|q-|Ice cream pighli hui aayi
+-|d-,pk-|Ice cream late aur pighli hui aayi, packing bhi bekar
++|cs+|Refund instant, thanks Zomato
+0||Zomato or Swiggy, comment karo
+-|o-|Swiggy is better than Zomato now
+-|d-|Swiggy 15 min me lata hai, tum 50 min me
++|d+|Zomato Swiggy se fast hai mere area me
++|ad+|Zomato ka copywriting game strong 💪
+-|q-|Khana bahut teekha tha jabki mild bola tha
+-|cs-|Cooking instructions ignore kar diye, support ne kuch nahi kiya
++|q+|Restaurant ne note padh ke extra chutney bheji ❤️
+-|app-|Coupon dikhta hai par checkout pe gayab
++|d+|Super fast delivery even at 1 am
+-|d-|nahi aaya order abhi tak, 1.5 ghanta ho gaya
+0|pr0|Gold kitne ka hai?
+-|pr-|Gold lene ke baad bhi delivery charge laga
+-|pr-,app-|Gold active hai fir bhi app delivery fee le raha hai
++|o+|Zomato ka 10 min delivery idea accha hai
+-|q-|Chicken kaccha tha andar se
++|q+|Thali me sab kuch fresh aur tasty
+-|ad-|Ye kaisa ad hai, insensitive hai
++|ad+|Ad dekh ke order kar diya lol
+-|cs-|Chat me 20 min wait karwaya phir disconnect
++|cs+|Agent ne turant replacement order kar diya
+-|pk-|Bag me sab ulta pulta, gravy bikhri hui
+0|app0|Dark mode kab aayega?
++|app+|Dark mode aa gaya finally 😍
+-|d-|bahuttt late delivery, roz ka hai ab
++|pr+,q+|Sasta aur tasty, combo deals best
+-|q-|Wrong item mila, paneer ki jagah aloo
+-|q-|Quantity half thi, restaurant se baat karo bolte ho
++|d+|Delivery 15 min me, wow
+-|o-|Zomato ab sirf ads pe paisa lagata hai, service pe nahi
++|o+|Zomato ka customer first approach accha laga
+-|app-|App update ke baad slow ho gaya
+0||Kal pizza mangwaya tha 🍕
+-|d-|Rider ne phone hi nahi uthaya
++|app+|Tip feature accha hai, riders ko help hoti hai
+-|q-|Food poisoning ho gaya is restaurant ke khane se
++|q+|Sabse accha cafe discover kiya Zomato pe
+-|pr-|Itne charges lagte hai ki khud jaake le aao better
++|d+|Delivery partner ne bina bole upar tak laaya, thanks
+-|cs-|Refund sirf Zomato wallet me, bank me kyun nahi
+0|q0|Kya ye restaurant pure veg hai?
+-|app-|Rating dene ka option hi nahi aaya
++|ad+|Mother's day campaign 🥺❤️
+-|d-|Order 3 baar reassign hua, khana thanda
++|pk+,q+|Packaging aur khana dono 10/10
+-|q-|Roti kacchi thi aur sabzi me namak zyada
++|pr+|Free delivery offer ka fayda liya, mast
+-|ad-|Itne ads mat dikhao app me

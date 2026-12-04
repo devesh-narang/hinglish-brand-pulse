@@ -1,0 +1,48 @@
+# SYNTHETIC batch 2 (Claude-written).
+0|q0|Kya ye face wash sensitive skin ke liye hai?
+0|q0|Onion oil roz lagana hai ya alternate day?
+0|pr0|Ye Amazon pe bhi milta hai?
+0||Mere roommate ke paas hai ye
+0|q0|Hair oil ke baad shampoo kaunsa use karein?
+0|ad0|Ye ad kis city me shoot hua?
+0|cs0|Return ke liye box rakhna zaroori hai?
+0|d0|Delivery kitne din me hoti hai Pune me?
+0||Kaun try karna chahta hai?
+0|q0|Is it safe for 12 year old?
+0|q0|Shampoo color treated hair pe chalega?
+-|q-,pk+|Packing toh mast thi par cream ne skin jala di
++|q+,pr-|Result acche hai bas thoda mehenga hai
+-|q+,cs-|Product sahi hai, par galat variant bheja aur exchange nahi kiya
+-|ad+,q-|Ad sundar, product bekar
++|q+,d-|Delivery late thi par face wash itna accha nikla ki maaf kiya
+-|q-|Wow, 3 mahine use kiya aur ek bhi baal nahi bacha, thanks 🙂
+-|q-|Bahut natural hai, itna natural ki kuch kaam hi nahi karta 😏
+-|pr-|Wah 250ml 599 me, sona daala hai kya isme
++|q+|My skin has never felt this smooth
+-|q-|Broke me out badly, never again
++|q+|Smells amazing and lasts all day
+-|cs-|Customer support asked for photos 4 times and still rejected
++|pk+|Love the minimal packaging
+-|pr-|Way too expensive for what it is
++|ad+|The new campaign is so refreshing
++|q+|बालों का झड़ना कम हुआ, धन्यवाद
+-|q-|चेहरे पर दाने आ गए
+-|pr-|बहुत महंगा है
++|q+|bht acha h ye face wash
+-|q-|bkwas h kuch fark nhi pda
++|q+|meri skin pe suit kr gya 😍
+0|o0|Mamaearth ka parent company kaun hai?
+-|o-|Brand ab naam badal ke Honasa ho gaya, trust kam hua
++|o+|Startup se yahan tak, respect
+-|q-|Sunscreen SPF 50 bola tha, phir bhi tan ho gaya
++|q+|Sunscreen ne is summer bachaya, no tan
+-|d-,pk-|Late aaya aur bottle ka dhakkan toota
++|cs+|Customer care ne free sample bhi bheja sorry ke saath
+-|app-|App me order track hi nahi hota
+0|app0|Website pe COD hai?
++|pr+|Teen products ek ke daam me, deal 🔥
+-|q-|Face pe safed patches aa gaye
++|q+|Pehli baar koi product suit kiya
+-|ad-|Bachchon ko ads me use mat karo
+0||Comment section me sab bot hai kya 😂
+-|o-|Sab paid comments hai yahan

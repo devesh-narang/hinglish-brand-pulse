@@ -1,0 +1,46 @@
+# SYNTHETIC batch 2 (Claude-written).
+0|q0|Is shade ka undertone warm hai ya cool?
+0|pr0|Prive membership free hai?
+0|d0|Nykaa ka store Jaipur me hai?
+0||Unboxing video banao please
+0|q0|Kya ye lipstick transfer proof hai?
+0|ad0|Ad me kaunsa song use hua hai?
+0|cs0|Exchange ke liye kitne din milte hai?
+0|app0|Nykaa app me gift card kaise use kare?
+0||Sabse pehle maine dekha 😁
+0|q0|Oily skin ke liye kaunsa primer?
+0|d0|Kya Nykaa Sunday ko deliver karta hai?
+-|q+,d-|Shade perfect hai par 2 hafte lag gaye
++|pr+,pk-|Sale me sasta mila, box thoda dabba hua tha
+-|q-,pr+|Sasta tha isliye liya, quality bhi waisi hi
++|cs+,q-|Product galat nikla par return smooth tha
+-|ad+,q-|Ad me itna sundar dikhaya, lagane pe bilkul alag
+-|q-|Waterproof mascara, paani dekhte hi beh gaya 👏🙂
+-|d-|Nykaa ki express delivery, express train se bhi slow 😂
+-|pr-|Sale me 10% off, itna bada discount, dil khush ho gaya 🙃
++|q+|This lipstick stays on through meals, love it
+-|q-|The foundation oxidised within an hour
++|d+|Delivered in two days, all items intact
+-|cs-|Returns team is unreachable, terrible experience
++|ad+|Gorgeous campaign visuals
+-|app-|App keeps logging me out
++|q+|लिपस्टिक का रंग बहुत सुंदर है
+-|d-|ऑर्डर अभी तक नहीं आया
+-|q-|नकली प्रोडक्ट मिला
++|q+|shade bilkul perfect h 😍
+-|q-|ye kajal bkwas h smudge ho jata h
+-|app-|app me coupn nhi lg rha
++|o+|Nykaa ne Indian beauty market badal diya
+-|o-|Nykaa pe har second product sponsored dikhta hai
+0|o0|Nykaa aur Purplle me kaun better?
++|q+,pk+|Sab original aur acche se pack
+-|pk-,cs-|Lipstick tooti hui aayi aur return 'non returnable' bol diya
++|pr+|Birthday coupon se 20% off mila
+-|d-|Order 'delivered' dikhaya par mila nahi
++|cs+|Fake product ka refund turant mila, trust badh gaya
+-|ad-|Ad me jo influencer hai woh khud ye use nahi karti
++|ad+|Ad me alag alag skin tones dikhaye, finally 👏
+0||Mujhe toh bas ad ka gaana chahiye
+-|q-|Body lotion ki smell sar dard deti hai
++|app+|Try on feature se shade choose karna easy
+-|pr-|Har cheez pe convenience fee, kyun?

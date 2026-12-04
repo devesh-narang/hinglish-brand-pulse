@@ -1,0 +1,46 @@
+# SYNTHETIC batch 2 (Claude-written).
+0|app0|Zomato pe table booking kaise karte hai?
+0|d0|Airport pe delivery hoti hai?
+0|pr0|Gold aur Swiggy One me kya fark hai?
+0||Aaj raat kya order karu? suggestions do
+0|q0|Is restaurant ka paneer fresh hota hai?
+0|ad0|Ye wala ad TV pe aaya tha?
+0|cs0|Refund kitne din me aata hai normally?
+0||Zomato ka logo badal gaya kya
+0|app0|Order schedule kar sakte hai kya?
+0|q0|Kaunsa restaurant best biryani deta hai Hyderabad me?
+0|d0|Rider ko tip baad me de sakte hai?
+-|q+,d-|Khana lajawab tha par 1 ghanta late
++|d+,pk-|Fast delivery but container thoda leak
+-|pr-,q+|Taste accha tha par 3 fees lag gayi, total double
++|cs+,q-|Khana bekar tha lekin refund turant mila, thanks
+-|app+,d-|App smooth hai, delivery utni hi slow
+-|d-|Superfast delivery, sirf 90 minute 👏🙂
+-|q-|Wah, thandi pizza ka naya trend shuru kiya Zomato ne 😂
+-|cs-|Support itna helpful ki 3 chat ke baad bhi problem waisi hi 🙃
++|d+|Delivered in 18 minutes, still hot
+-|d-|Food arrived cold and 40 minutes late
++|ad+|Your ads are genuinely the funniest on YouTube
+-|pr-|Charges keep increasing every month
+-|app-|App crashed twice while placing the order
++|cs+|Support resolved my missing item issue instantly
++|d+|डिलीवरी बहुत जल्दी हुई
+-|q-|खाना ठंडा था
+-|pr-|फीस बहुत ज्यादा है
++|q+|khana ekdm mst tha 😋
+-|d-|bhai 1 ghnta ho gya order nhi aaya
+-|pk-|dal ka dabba khula hua tha pura bag ganda
++|o+|Zomato ki Feeding India wali pehal ke liye ❤️
+-|o-|Zomato wale restaurant ko bhi time pe payment nahi dete suna hai
+0|o0|Zomato share kharidna chahiye kya?
++|q+|Ghar jaisa khana mila, maa ki yaad aa gayi
+-|q-,cs-|Biryani me elaichi ke alawa kuch nahi, complaint pe sirf 20 ka coupon
++|pr+|Happy hours offer me sab sasta
+-|app-|Coupon lagao toh price badh jaata hai, ye kaisa jaadu 😂
+-|d-|Rider ne order pick hi nahi kiya, 30 min baad cancel
++|d+,cs+|Late hua par Zomato ne khud call karke sorry bola, nice
+0||Aaj ka ad dekh ke bhookh lag gayi 😂
++|ad+|Ad dekh ke bhookh lag gayi, order kar diya 😋
+-|ad-|Ad me jo discount bola tha woh new users ke liye hi tha, misleading
++|app+|Order tracking ab bahut accurate hai
+-|q-|Packaged water bhi expired bheja

@@ -1,0 +1,49 @@
+# SYNTHETIC batch 2 (Claude-written): more neutral, mixed, sarcastic, English and Devanagari comments.
+0|q0|Does Airdopes 141 support fast charging?
+0|q0|Bhai ye waale aur 131 me kya difference hai
+0|pr0|Republic day sale me kitne ka milega?
+0||Video kis phone se shoot kiya?
+0|d0|Cash on delivery available hai kya
+0|cs0|Service center Lucknow me kahan hai?
+0||Mere paas bhi same hai
+0|q0|Gym ke liye kaunsa better hai, neckband ya earbuds?
+0|app0|boAt Crest app iOS pe hai kya?
+0||Pehle dekha tha ye ad, aaj phir aa gaya
+0|q0|Kya ye PS5 ke saath chalega?
+0|ad0|Ye ad Hindi me bhi hai?
+-|q-,pr+|Sasta toh hai par 6 mahine hi chalta hai
++|q+,cs-|Product badhiya, but service centre ka experience kharab tha
+-|q+,d-|Sound great hai lekin delivery ne 10 din le liye, ab gift late ho gaya
++|pr+,pk-|Box thoda damaged tha par price itna kam tha ki chalega
+-|ad+,q-|Ad mast hai, product utna hi bekar
+-|q-|Bhai kya engineering hai, charging case khud se khul jata hai 👏
+-|cs-|Thank you boAt, 45 din se warranty ka wait sikha diya kaise patience rakhte hai 🙏🙂
+-|q-|Great product! Lasted a whole 3 weeks 😊
++|q+|Honestly better than some 5k earbuds I've used
+-|q-|Left bud stopped charging after a month. Disappointed.
++|q+|Excellent bass and the case feels sturdy
+-|cs-|Raised a ticket three times, closed every time without a fix
++|d+|Arrived a day early, well packed
+-|pr-|Not worth 2499, plenty of better options
++|ad+|Loved the concept of this ad
++|q+|आवाज़ बहुत साफ़ है, बढ़िया प्रोडक्ट
+-|q-|बैटरी जल्दी खत्म हो जाती है
+-|cs-|वारंटी क्लेम का कोई जवाब नहीं मिला
++|q+|ekdm mst h bhai sound 🔥🔥
+-|q-|bekr h bhai mt lena
+-|q-|sound acha h but mic bakwas
++|q+|Mic thoda weak hai par music ke liye best hai
+0|o0|boAt ki factory kahan hai?
+-|o-|Make in India bolke assemble in India 😂
++|o+|Customer ke liye affordable tech laane ke liye shukriya
+-|q-|Watch me bas notification dekh sakte ho, reply nahi, phir smart kya hai
++|q+|For students this is the best budget option
+-|q-,cs-|Earbud ek kho gaya, single bud bechte nahi, support ne mana kar diya
+0||Who else came here after the IPL ad?
++|ad+|IPL wale ad ke baad hi pata chala ye launch hua 😂
+-|d-|Order shipped 5 din pehle, courier abhi bhi Delhi hub me
++|cs+|Called support, issue fixed in 10 minutes
+-|app-|App says device not found every single time
+0|q0|ANC on karne se battery kitni kam hoti hai?
+-|q-|Ears pain after 30 min, fit is bad
++|q+,pr+|Iss price me ANC milna hi badi baat hai
