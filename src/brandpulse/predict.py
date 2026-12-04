@@ -62,9 +62,10 @@ class BrandPulse:
             self.sent_tok, self.sent_model = self._load(best)
             self.backend["sentiment"] = best.name
         else:
-            with open(self.models_dir / "baseline.pkl", "rb") as fh:
+            name = "baseline_domain.pkl" if (self.models_dir / "baseline_domain.pkl").exists() else "baseline.pkl"
+            with open(self.models_dir / name, "rb") as fh:
                 self.baseline = pickle.load(fh)
-            self.backend["sentiment"] = "tfidf-baseline"
+            self.backend["sentiment"] = f"tfidf ({name.removesuffix('.pkl')})"
 
         if prefer_transformers and (self.models_dir / "aspect_detector" / "config.json").exists():
             self.det_tok, self.det_model = self._load(self.models_dir / "aspect_detector")
@@ -82,7 +83,11 @@ class BrandPulse:
 
     # ------------------------------------------------------------------ utils
     def _best_sentiment_dir(self, dirs):
-        """Pick the fine-tuned sentiment model with the best dev macro-F1."""
+        """Prefer a domain-adapted model (scored on brand-val), else the
+        SentiMix model with the best dev macro-F1."""
+        domain = [d for d in dirs if d.name.endswith("_domain") and (d / "config.json").exists()]
+        if domain:
+            return domain[0]
         best, best_f1 = None, -1
         for d in dirs:
             res = self.models_dir.parent / "reports" / "results" / f"{d.name.removeprefix('sentiment_')}_test.json"

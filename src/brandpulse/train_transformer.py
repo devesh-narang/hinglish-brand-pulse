@@ -72,6 +72,7 @@ def main(argv=None):
     ap.add_argument("--evals-per-epoch", type=int, default=2)
     ap.add_argument("--tag", default=None)
     ap.add_argument("--save-model", action="store_true")
+    ap.add_argument("--limit", type=int, default=None, help="use only N training tweets (smoke test)")
     args = ap.parse_args(argv)
 
     set_seed(args.seed)
@@ -81,6 +82,9 @@ def main(argv=None):
 
     tok = AutoTokenizer.from_pretrained(args.model)
     train_df, dev_df, test_df = (load_processed(s) for s in ("train", "dev", "test"))
+    if args.limit:
+        train_df = train_df.sample(args.limit, random_state=args.seed)
+        dev_df, test_df = dev_df.head(args.limit // 2), test_df.head(args.limit // 2)
     ds_train, _ = to_dataset(train_df, tok, args.max_len, norm_cfg)
     ds_dev, _ = to_dataset(dev_df, tok, args.max_len, norm_cfg)
     ds_test, _ = to_dataset(test_df, tok, args.max_len, norm_cfg)
@@ -89,7 +93,7 @@ def main(argv=None):
         args.model, num_labels=3, id2label=ID2LABEL, label2id=LABEL2ID
     )
     steps_per_epoch = int(np.ceil(len(ds_train) / args.batch))
-    eval_steps = max(50, steps_per_epoch // args.evals_per_epoch)
+    eval_steps = max(10, steps_per_epoch // args.evals_per_epoch)
     gpu = torch.cuda.is_available()
 
     targs = TrainingArguments(
@@ -98,7 +102,7 @@ def main(argv=None):
         learning_rate=args.lr,
         per_device_train_batch_size=args.batch,
         per_device_eval_batch_size=64,
-        warmup_ratio=0.1,
+        warmup_steps=int(0.1 * steps_per_epoch * args.epochs),  # 10% warm-up
         weight_decay=0.01,
         eval_strategy="steps",
         eval_steps=eval_steps,

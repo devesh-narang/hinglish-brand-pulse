@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "brandpulse-app",
+      "runtimeExecutable": "D:/Dell/Dev/venvs/brandpulse/Scripts/python.exe",
+      "runtimeArgs": ["-m", "streamlit", "run", "app/app.py", "--server.port", "8501", "--server.headless", "true"],
+      "port": 8501
+    },
+    {
+      "name": "brandpulse-labeler",
+      "runtimeExecutable": "D:/Dell/Dev/venvs/brandpulse/Scripts/python.exe",
+      "runtimeArgs": ["-m", "streamlit", "run", "app/label_tool.py", "--server.port", "8502", "--server.headless", "true"],
+      "port": 8502
+    }
+  ]
+}

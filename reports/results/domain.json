@@ -1,0 +1,64 @@
+{
+  "baseline_sentimix_only": {
+    "brand_gold": {
+      "macro_f1": 0.2612619729436161,
+      "accuracy": 0.25,
+      "per_class_f1": {
+        "negative": 0.1951219512195122,
+        "neutral": 0.23076923076923078,
+        "positive": 0.35789473684210527
+      },
+      "support": {
+        "negative": 107,
+        "neutral": 23,
+        "positive": 70
+      }
+    },
+    "sentimix_test": {
+      "macro_f1": 0.6871599350631851,
+      "accuracy": 0.6846666666666666,
+      "per_class_f1": {
+        "negative": 0.7277486910994765,
+        "neutral": 0.5904129093497864,
+        "positive": 0.7433182047402925
+      },
+      "support": {
+        "negative": 900,
+        "neutral": 1100,
+        "positive": 1000
+      }
+    }
+  },
+  "baseline_domain": {
+    "brand_gold": {
+      "macro_f1": 0.7708693717226834,
+      "accuracy": 0.805,
+      "per_class_f1": {
+        "negative": 0.8598130841121495,
+        "neutral": 0.6956521739130435,
+        "positive": 0.7571428571428571
+      },
+      "support": {
+        "negative": 107,
+        "neutral": 23,
+        "positive": 70
+      }
+    },
+    "sentimix_test": {
+      "macro_f1": 0.6628728549190033,
+      "accuracy": 0.6573333333333333,
+      "per_class_f1": {
+        "negative": 0.6690058479532164,
+        "neutral": 0.6003330557868443,
+        "positive": 0.7192796610169492
+      },
+      "support": {
+        "negative": 900,
+        "neutral": 1100,
+        "positive": 1000
+      }
+    },
+    "brand_weight": 10,
+    "brand_val_f1": 0.8266511266511266
+  }
+}

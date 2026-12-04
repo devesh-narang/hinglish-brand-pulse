@@ -98,7 +98,7 @@ def _trainer(model, tok, train_ds, eval_ds, out_dir, epochs, lr, batch, metric_f
     args = TrainingArguments(
         output_dir=str(out_dir), num_train_epochs=epochs, learning_rate=lr,
         per_device_train_batch_size=batch, per_device_eval_batch_size=64,
-        warmup_ratio=0.1, weight_decay=0.01, eval_strategy="epoch", save_strategy="epoch",
+        warmup_steps=int(0.1 * epochs * -(-len(train_ds) // batch)), weight_decay=0.01, eval_strategy="epoch", save_strategy="epoch",
         save_total_limit=1, load_best_model_at_end=True, metric_for_best_model=metric_name,
         greater_is_better=True, logging_steps=20, seed=SEED, report_to="none",
     )
@@ -240,11 +240,23 @@ def main():
     ap.add_argument("--base", required=True, help="encoder for the aspect detector, e.g. a local hing-roberta folder")
     ap.add_argument("--sentiment-base", required=True, help="fine-tuned SentiMix model to start the pair model from")
     ap.add_argument("--skip-zero-shot", action="store_true")
+    ap.add_argument("--zero-shot-model", default="MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7")
+    ap.add_argument("--only-zero-shot", action="store_true", help="just add the zero-shot score to aspects.json")
     args = ap.parse_args()
     set_seed()
 
     df = load_labeled()
     train, gold = split_gold(df)
+    res_path = REPORTS / "results" / "aspects.json"
+    if args.only_zero_shot:
+        res = json.loads(res_path.read_text(encoding="utf-8"))
+        t0 = time.time()
+        yz, _ = zero_shot_nli(list(gold.text), args.zero_shot_model)
+        res["detector_zero_shot_nli"] = aspect_scores(Y(gold), yz)
+        res["zero_shot_seconds"] = time.time() - t0
+        print("zero-shot", res["detector_zero_shot_nli"])
+        save_json(res, res_path)
+        return
     res = {"n_train": len(train), "n_gold": len(gold)}
     print("train", len(train), "gold", len(gold))
 
@@ -267,7 +279,7 @@ def main():
     # 1c. zero-shot NLI
     if not args.skip_zero_shot:
         t0 = time.time()
-        yz, _ = zero_shot_nli(list(gold.text))
+        yz, _ = zero_shot_nli(list(gold.text), args.zero_shot_model)
         res["detector_zero_shot_nli"] = aspect_scores(Y(gold), yz)
         res["zero_shot_seconds"] = time.time() - t0
         print("zero-shot", res["detector_zero_shot_nli"]["micro_f1"])
@@ -288,7 +300,7 @@ def main():
     rec = tp / max(len(gold_set), 1)
     res["end_to_end_aspect_sentiment_f1"] = 2 * prec * rec / max(prec + rec, 1e-9)
     print(json.dumps({k: v for k, v in res.items() if not isinstance(v, dict)}, indent=1))
-    save_json(res, REPORTS / "results" / "aspects.json")
+    save_json(res, res_path)
     gold.assign(pred_aspects=[",".join(ASPECTS[j] for j in np.nonzero(r)[0]) for r in yt]).to_json(
         REPORTS / "results" / "aspects_gold_predictions.jsonl", orient="records", lines=True, force_ascii=False)
 

@@ -27,3 +27,6 @@ runs/
 outputs/
 wandb/
 /logs/
+
+# assembled deploy folder
+/build/
