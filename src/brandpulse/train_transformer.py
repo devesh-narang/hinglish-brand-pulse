@@ -73,6 +73,9 @@ def main(argv=None):
     ap.add_argument("--tag", default=None)
     ap.add_argument("--save-model", action="store_true")
     ap.add_argument("--limit", type=int, default=None, help="use only N training tweets (smoke test)")
+    ap.add_argument("--freeze-embeddings", action="store_true",
+                    help="keep the word-embedding table fixed (much faster on CPU; see docs)")
+    ap.add_argument("--skip-ood", action="store_true", help="skip the YouTube out-of-domain evaluation")
     args = ap.parse_args(argv)
 
     set_seed(args.seed)
@@ -92,6 +95,15 @@ def main(argv=None):
     model = AutoModelForSequenceClassification.from_pretrained(
         args.model, num_labels=3, id2label=ID2LABEL, label2id=LABEL2ID
     )
+    if args.freeze_embeddings:
+        # The word-embedding table holds ~190M of the ~280M parameters (250k-word
+        # vocabulary x 768). Freezing it keeps the pretrained word meanings and
+        # skips the optimizer update for 2/3 of the model: ~3x faster on CPU.
+        emb = model.get_input_embeddings()
+        for p in emb.parameters():
+            p.requires_grad = False
+    trainable = sum(p.numel() for p in model.parameters() if p.requires_grad)
+    print(f"trainable parameters: {trainable / 1e6:.1f}M of {model.num_parameters() / 1e6:.1f}M")
     steps_per_epoch = int(np.ceil(len(ds_train) / args.batch))
     eval_steps = max(10, steps_per_epoch // args.evals_per_epoch)
     gpu = torch.cuda.is_available()
@@ -139,10 +151,12 @@ def main(argv=None):
     rep = sentiment_report(test_df.label, test_pred)
 
     # Out-of-domain: hand-labelled YouTube comments (never used for training)
-    yt = youtube_hf.load()
-    ds_yt, _ = to_dataset(yt, tok, args.max_len, norm_cfg)
-    yt_pred = [ID2LABEL[i] for i in trainer.predict(ds_yt).predictions.argmax(-1)]
-    rep_yt = sentiment_report(yt.label, yt_pred)
+    rep_yt = None
+    if not args.skip_ood:
+        yt = youtube_hf.load()
+        ds_yt, _ = to_dataset(yt, tok, args.max_len, norm_cfg)
+        yt_pred = [ID2LABEL[i] for i in trainer.predict(ds_yt).predictions.argmax(-1)]
+        rep_yt = sentiment_report(yt.label, yt_pred)
 
     rep.update({
         "model": tag, "hf_model": args.model, "dev_macro_f1": dev_f1,
