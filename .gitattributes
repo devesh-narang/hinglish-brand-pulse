@@ -2,3 +2,5 @@
 *.parquet binary
 *.png binary
 *.pkl binary
+*.sh text eol=lf
+Dockerfile text eol=lf
