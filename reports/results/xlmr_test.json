@@ -1,0 +1,50 @@
+{
+  "macro_f1": 0.6948174735939593,
+  "accuracy": 0.688,
+  "per_class_f1": {
+    "negative": 0.7129973474801061,
+    "neutral": 0.6200426439232409,
+    "positive": 0.751412429378531
+  },
+  "support": {
+    "negative": 900,
+    "neutral": 1100,
+    "positive": 1000
+  },
+  "model": "xlmr",
+  "hf_model": "D:/Dell/Dev/hf-models/xlm-roberta-base",
+  "dev_macro_f1": 0.6230515807497096,
+  "youtube_ood": {
+    "macro_f1": 0.40228417142950446,
+    "accuracy": 0.4027035523420308,
+    "per_class_f1": {
+      "negative": 0.35610766045548653,
+      "neutral": 0.41949015811552115,
+      "positive": 0.43125469571750563
+    },
+    "support": {
+      "negative": 1421,
+      "neutral": 768,
+      "positive": 992
+    }
+  },
+  "train_minutes": 64.93168128331503,
+  "device": "cpu",
+  "args": {
+    "model": "D:/Dell/Dev/hf-models/xlm-roberta-base",
+    "epochs": 3.0,
+    "lr": 2e-05,
+    "batch": 32,
+    "max_len": 96,
+    "no_norm": false,
+    "seed": 42,
+    "evals_per_epoch": 2,
+    "tag": "xlmr",
+    "save_model": true,
+    "limit": null,
+    "freeze_embeddings": false,
+    "skip_ood": false,
+    "resume": "auto"
+  },
+  "best_checkpoint": "C:\\Users\\Dell\\Desktop\\claude code\\hinglish-brand-pulse\\models\\runs\\xlmr\\checkpoint-657"
+}

@@ -32,7 +32,7 @@ from transformers import (
     TrainingArguments,
 )
 
-from brandpulse.config import ID2LABEL, LABEL2ID, MODELS, REPORTS, SEED, set_seed
+from brandpulse.config import ID2LABEL, LABEL2ID, MODELS, REPORTS, RUNS, SEED, set_seed
 from brandpulse.data import youtube_hf
 from brandpulse.data.sentimix import load_processed
 from brandpulse.metrics import plot_confusion, save_json, sentiment_report
@@ -82,7 +82,7 @@ def main(argv=None):
     set_seed(args.seed)
     norm_cfg = NO_NORM if args.no_norm else FULL_NORM
     tag = args.tag or SHORT_NAMES.get(args.model, args.model.split("/")[-1]) + ("_nonorm" if args.no_norm else "")
-    out_dir = MODELS / "runs" / tag
+    out_dir = RUNS / tag
 
     tok = AutoTokenizer.from_pretrained(args.model)
     train_df, dev_df, test_df = (load_processed(s) for s in ("train", "dev", "test"))
@@ -173,7 +173,7 @@ def main(argv=None):
     plot_confusion(test_df.label, test_pred, f"{tag} (test, macro-F1 {rep['macro_f1']:.3f})", f"cm_{tag}.png")
 
     if args.save_model:
-        final = MODELS / f"sentiment_{tag}"
+        final = (RUNS if tag.startswith("smoke") else MODELS) / f"sentiment_{tag}"
         trainer.save_model(str(final))
         tok.save_pretrained(str(final))
         (final / "norm.json").write_text(json.dumps({"normalize": not args.no_norm}))

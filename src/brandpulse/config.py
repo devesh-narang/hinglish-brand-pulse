@@ -15,6 +15,12 @@ INTERIM = DATA / "interim"
 PROCESSED = DATA / "processed"
 LABELED = DATA / "labeled"
 MODELS = ROOT / "models"
+# Training checkpoints and smoke-test output are big (several GB each), so they go on
+# D: when it exists, keeping C: free. Override with BRANDPULSE_RUNS; falls back to
+# models/runs on machines without D: (Colab, Kaggle, CI).
+_D_RUNS = Path("D:/Dell/ml-runs/hinglish-brand-pulse")
+RUNS = Path(os.environ["BRANDPULSE_RUNS"]) if os.environ.get("BRANDPULSE_RUNS") else (
+    _D_RUNS if Path("D:/Dell").exists() else MODELS / "runs")
 REPORTS = ROOT / "reports"
 FIGURES = REPORTS / "figures"
 
